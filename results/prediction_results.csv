@@ -1,0 +1,9 @@
+validation,model,RMSE,MAE,R2
+Random 5-fold,Uniform swing (baseline),16.305,13.256,0.236
+Random 5-fold,Linear regression,13.283,10.351,0.493
+Random 5-fold,Random forest,10.666,7.668,0.673
+Random 5-fold,LightGBM,8.812,6.355,0.777
+Leave-one-county-out,Uniform swing (baseline),17.754,14.615,0.094
+Leave-one-county-out,Linear regression,15.999,12.743,0.264
+Leave-one-county-out,Random forest,15.871,12.489,0.276
+Leave-one-county-out,LightGBM,15.783,12.41,0.284

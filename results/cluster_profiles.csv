@@ -1,0 +1,5 @@
+cluster,type,income_median,pct_university,pct_20_39,pct_65plus,pct_under20,log_density,pop_growth,villages,mean_swing_pts,margin_2026_pts
+0,"Less educated, rural",417.266,0.262,0.24,0.32,0.092,2.364,-0.065,1913,7.9,5.286
+1,"Families with children, few elderly",636.789,0.443,0.322,0.194,0.195,3.964,0.068,1030,13.527,2.228
+2,"Young adults, few elderly",439.128,0.332,0.311,0.234,0.144,2.973,-0.019,2473,11.563,3.527
+3,"Dense urban, highly educated",529.617,0.445,0.264,0.287,0.136,4.206,-0.026,2238,9.646,-2.288

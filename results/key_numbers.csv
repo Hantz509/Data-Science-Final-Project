@@ -1,0 +1,9 @@
+,0
+villages_total_2026,7721
+villages_analysis_sample,6109
+counties_in_sample,13
+median_margin_swing_pts,12.93
+share_villages_towards_dpp,0.733
+M2_r2,0.779
+M1_r2,0.046
+best_loco_model,LightGBM

@@ -1,0 +1,28 @@
+model,feature,coef,lo,hi,p
+M1: demographics only,Median household income,1.396,-0.213,3.004,0.089
+M1: demographics only,Share with university degree (district),0.662,-1.918,3.242,0.615
+M1: demographics only,Share of adults aged 20–39,2.835,0.651,5.019,0.011
+M1: demographics only,Share of adults aged 65+,-0.183,-2.272,1.905,0.863
+M1: demographics only,Share of residents under 20,0.115,-1.145,1.375,0.858
+M1: demographics only,Men per 100 women,2.636,1.068,4.204,0.001
+M1: demographics only,Population growth 2022–26,-0.974,-1.633,-0.315,0.004
+M1: demographics only,Population density (log),1.649,-0.614,3.912,0.153
+M1: demographics only,Change in turnout,0.3,-0.696,1.295,0.555
+M2: + county fixed effects,Median household income,0.335,-0.133,0.803,0.16
+M2: + county fixed effects,Share with university degree (district),0.522,-0.396,1.439,0.265
+M2: + county fixed effects,Share of adults aged 20–39,-0.327,-1.11,0.456,0.413
+M2: + county fixed effects,Share of adults aged 65+,-0.804,-1.632,0.024,0.057
+M2: + county fixed effects,Share of residents under 20,-0.14,-0.634,0.353,0.577
+M2: + county fixed effects,Men per 100 women,-0.542,-1.092,0.009,0.054
+M2: + county fixed effects,Population growth 2022–26,-0.057,-0.371,0.256,0.72
+M2: + county fixed effects,Population density (log),0.502,-0.181,1.185,0.15
+M2: + county fixed effects,Change in turnout,0.279,-0.095,0.652,0.144
+M3: + 2022 margin,Median household income,0.174,-0.334,0.681,0.502
+M3: + 2022 margin,Share with university degree (district),0.914,-0.01,1.838,0.052
+M3: + 2022 margin,Share of adults aged 20–39,-0.024,-0.841,0.793,0.953
+M3: + 2022 margin,Share of adults aged 65+,-0.565,-1.418,0.288,0.194
+M3: + 2022 margin,Share of residents under 20,-0.346,-0.893,0.2,0.214
+M3: + 2022 margin,Men per 100 women,0.307,-0.238,0.853,0.269
+M3: + 2022 margin,Population growth 2022–26,-0.098,-0.366,0.17,0.475
+M3: + 2022 margin,Population density (log),1.063,0.322,1.804,0.005
+M3: + 2022 margin,Change in turnout,0.327,-0.028,0.681,0.071
